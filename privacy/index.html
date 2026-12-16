@@ -13,10 +13,10 @@ th,td{border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top}th{ba
 </head>
 <body>
 <header><h1>EduFi Privacy Policy</h1></header>
-<p class="meta">EduFi for Android and Windows, published by Eduthing Limited. Last updated: 16 December 2026.</p>
+<p class="meta">EduFi for Android and Windows, published by Eduthing Limited. Last updated: 16 December 2026 (revision 2).</p>
 
 <h2>1. What EduFi does</h2>
-<p>EduFi connects your device to your school's secure Wi-Fi. You sign in with your school account in your web browser. EduFi then downloads a personal Wi-Fi certificate from your school's Wi-Fi portal and sets up the school Wi-Fi network on your device using that certificate, instead of a shared password. On Android, Android asks you to confirm before the network is saved. On Windows, EduFi asks for your consent before it changes any Wi-Fi settings.</p>
+<p>EduFi connects your device to your school's secure Wi-Fi. You sign in with your school account in your web browser. EduFi then downloads a personal Wi-Fi certificate from your school's Wi-Fi portal and sets up the school Wi-Fi network on your device using that certificate, instead of a shared password. On Android 12 and later, Android normally asks you to save the network. On Android 10 and 11, you may need to allow EduFi to suggest Wi-Fi networks. On Android 8 and 9, EduFi adds the network directly once you have signed in. On Windows, EduFi asks for your consent before it changes any Wi-Fi settings.</p>
 
 <h2>2. Who is responsible for your data</h2>
 <p>Your school is the data controller for the personal data used to give you Wi-Fi access. Eduthing Limited runs the Wi-Fi service for the school as its data processor and publishes this app. If you have a question about how your data is used, contact your school first. You can also contact Eduthing at <a href="mailto:apps@eduthing.co.uk">apps@eduthing.co.uk</a>.</p>
@@ -30,10 +30,11 @@ th,td{border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top}th{ba
 <tr><td>Windows only: a random installation ID created by EduFi, sent with requests to the portal</td><td>To tell installations apart when troubleshooting enrolment problems. It does not contain your name or device details. The Android app does not create or send an installation ID.</td><td>Your device and the portal's request records</td></tr>
 <tr><td>Wi-Fi connection records: the account linked to the certificate, your device's network (MAC) address, the access point, the IP address you are given and connection times</td><td>To give you network access and to meet the school's safeguarding and web-filtering duties</td><td>The school's Wi-Fi authentication server, and LGfL (the London Grid for Learning), the school's internet filtering provider</td></tr>
 </table>
-<p>Your school password is entered only on your school's own sign-in page in your browser. EduFi never sees or stores it.</p>
+<p>Your school password is typed only in your browser, on the sign-in page your school uses. EduFi never sees or stores it.</p>
+<p>The EduFi app itself sends data only to your school's Wi-Fi portal: your sign-in and the request for your device certificate. Wi-Fi connection records (the last row above) are created by the school's network when your device connects, not by the app.</p>
 
 <h2>4. What stays on your device</h2>
-<p><strong>Android:</strong> the school Wi-Fi network and your Wi-Fi certificate are stored by Android in its Wi-Fi settings. EduFi keeps the name of your school's profile and the date your Wi-Fi access expires, so it can show your status and remind you before it ends. The temporary sign-in token is deleted as soon as your certificate has been downloaded. EduFi's data is excluded from device backups and transfers. Renewal reminders are scheduled on your device; nothing is sent to Eduthing to do this.</p>
+<p><strong>Android:</strong> Android manages the school Wi-Fi settings and your device certificate. EduFi stores your school and profile identifiers, the expiry date of your Wi-Fi access and your reminder preferences, so it can show your status and remind you before your access ends. The temporary sign-in token is deleted as soon as EduFi has tried to download your certificate, and again whenever you start setup. EduFi excludes its data from Android backup and device transfer. Renewal reminders are scheduled on your device; nothing is sent to Eduthing to do this.</p>
 <p><strong>Windows:</strong> your Wi-Fi certificate and its private key are stored in your Windows user certificate store. The school Wi-Fi network is saved in your Windows Wi-Fi settings. The random installation ID is stored in your user profile.</p>
 
 <h2>5. What EduFi does not do</h2>
@@ -44,13 +45,13 @@ th,td{border:1px solid #ccc;padding:8px;text-align:left;vertical-align:top}th{ba
 </ul>
 
 <h2>6. Who your data is shared with</h2>
-<p>Your data is shared only with your school, with Eduthing as the school's processor, and with LGfL (the London Grid for Learning), the school's internet filtering provider, for safeguarding and web filtering. Google handles your sign-in under your school's Google Workspace agreement. Google Play (Android) and the Microsoft Store (Windows) deliver the app under their own privacy statements.</p>
+<p>The EduFi app sends data only to your school's Wi-Fi portal, which Eduthing runs as the school's processor. It does not share data with advertisers or any other third party, and it does not send data to LGfL. When your device connects to the school Wi-Fi, the school's network creates connection records, and the school shares those with LGfL (the London Grid for Learning), its internet filtering provider, for safeguarding and web filtering. Google handles your sign-in under your school's Google Workspace agreement. Google Play (Android) and the Microsoft Store (Windows) deliver the app under their own privacy statements.</p>
 
 <h2>7. How long your data is kept</h2>
 <p>Certificates expire automatically. Your school can revoke them at any time, for example when you leave or lose a device. Wi-Fi connection records are kept for up to 12 months and are then deleted. Certificate records are kept until 12 months after the certificate expires or is revoked, so that access can be withdrawn and problems investigated. Your school's own data retention policy may set a shorter period. LGfL keeps filtering records under its own agreement with your school.</p>
 
-<h2>8. Removing EduFi and deleting your data</h2>
-<p><strong>Android:</strong> you can uninstall EduFi at any time, which deletes the app's own data. Depending on your Android version, the school Wi-Fi network may stay saved after uninstalling. To remove it, open Settings, go to Network &amp; internet (or Connections), then Wi-Fi, open Saved networks and choose Forget for the school network.</p>
+<h2 id="deletion">8. Removing EduFi and deleting your data</h2>
+<p><strong>Android:</strong> you can uninstall EduFi at any time, which deletes the app's own data. Depending on your Android version, the school Wi-Fi network may stay saved after uninstalling. To remove it, open Settings, go to Network &amp; internet (or Connections), then Wi-Fi, open Saved networks and choose Forget for the school network. On devices where EduFi suggests the network instead of saving it (Android 10 and 11), the network may not appear under Saved networks; uninstalling EduFi, or removing its permission to control Wi-Fi, stops the suggestion.</p>
 <p><strong>Windows:</strong> you can uninstall EduFi from Windows Settings at any time. Uninstalling the app does not remove the school Wi-Fi network or your certificate, so you can still connect. To remove them, open Windows Settings, go to Network &amp; internet, then Wi-Fi, then Manage known networks, and choose Forget for the school network. Then delete the certificate in Manage user certificates (certmgr.msc).</p>
 <p>To have your certificate revoked or the data held about you on the school's Wi-Fi service deleted, ask your school's IT team or email <a href="mailto:apps@eduthing.co.uk">apps@eduthing.co.uk</a>. We will act on the school's instructions as its processor.</p>
 
